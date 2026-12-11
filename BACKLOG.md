@@ -7,11 +7,10 @@ Lancer en local : `npm install` puis `npm run dev`. Build : `npm run build` → 
 
 ## 1. Bloquant avant la mise en ligne
 
-- [ ] **Compléter les mentions légales**: `src/Legal.vue`, objets `editor` et `host` en haut du fichier.
-  Il reste 8 champs `[À compléter]` (`grep -n "À compléter" src/Legal.vue`).
-  *Fait quand* : plus aucun `[À compléter]` dans le fichier.
-- [ ] **Choisir l'hébergement et le domaine** (Netlify, Vercel, Cloudflare Pages…).
-  Réglages : commande `npm run build`, dossier `dist`. Reporter l'hébergeur dans `src/Legal.vue`.
+- [ ] **Faire relire la page légale** (`src/Legal.vue`) : tous les champs sont remplis. Ajouter le numéro de téléphone d'OVH, à relever sur son site officiel.
+- [ ] **Vérifier que `contact@signy.site` reçoit bien les emails** : l'adresse est publiée dans la page légale pour les demandes de suppression.
+- [ ] **Mettre en ligne chez OVH.**
+  Lancer `npm run build`, puis envoyer le contenu de `dist/` à la racine web de l'hébergement. Si l'hébergeur change, mettre à jour `src/Legal.vue`.
   *Fait quand* : le site répond sur le domaine final.
 - [ ] **Déployer à la racine d'un domaine**: les liens sont absolus (`/mentions-legales.html`, `/#waitlist`, `/favicon.png`).
   Un déploiement dans un sous-dossier (ex. GitHub Pages `user.github.io/signy/`) casse ces liens. Dans ce cas, définir `base` dans `vite.config.js`.
@@ -19,7 +18,7 @@ Lancer en local : `npm install` puis `npm run dev`. Build : `npm run build` → 
 
 ## 2. À fournir / décider par le porteur du projet (pas des tâches dev)
 
-- [ ] Informations légales de l'éditeur (cf. point 1).
+- [ ] Supprimer la liste Brevo au plus tard 12 mois après le lancement (durée annoncée dans `src/Legal.vue`).
 - [ ] URLs des réseaux sociaux. Les ajouter dans `socials` en haut de `src/App.vue` : une icône s'affiche dès que son `href` est rempli.
 - [ ] Double opt-in Brevo (optionnel) : actuellement en inscription simple. S'il est activé, changer le message de succès dans `src/components/WaitlistForm.vue`.
 - [ ] Supprimer de la liste Brevo le contact de test `pas-un-email`, s'il existe.

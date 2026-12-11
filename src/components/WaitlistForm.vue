@@ -41,6 +41,6 @@ async function submit() {
       </button>
     </form>
     <p v-if="status === 'error'" class="form-error" role="alert">Oups, l'inscription n'a pas marché. Réessaie dans un instant.</p>
-    <p class="legal">En t'inscrivant, tu acceptes de recevoir des emails de Signy. Désinscription possible à tout moment. <a href="/mentions-legales.html">En savoir plus</a></p>
+    <p class="legal">En t'inscrivant, tu confirmes avoir 15 ans ou plus et tu acceptes de recevoir par email l'annonce du lancement et les actualités de Signy. Désinscription possible à tout moment. <a href="/mentions-legales.html">En savoir plus</a></p>
   </div>
 </template>

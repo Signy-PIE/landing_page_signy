@@ -87,7 +87,7 @@ const steps = ['Choisis ta leçon', 'Apprends avec des vidéos', 'Progresse à t
   </section>
 
   <footer class="legal-bar">
-    <p>Ton email sert uniquement à te prévenir du lancement de Signy. Il est stocké chez Brevo, en Europe, n'est jamais revendu, et tu peux te désinscrire à tout moment.</p>
+    <p>Ton email sert uniquement à t'envoyer l'annonce du lancement et les actualités de Signy. Il est stocké chez Brevo, en Europe, n'est jamais revendu, et tu peux te désinscrire à tout moment.</p>
     <p>© {{ new Date().getFullYear() }} Signy · <a href="/mentions-legales.html">Mentions légales et confidentialité</a></p>
   </footer>
 </template>
