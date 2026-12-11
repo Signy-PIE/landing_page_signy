@@ -18,59 +18,75 @@ const host = {
   </header>
 
   <main class="legal-page">
-    <h1>Mentions légales et confidentialité</h1>
+    <h1>Mentions légales et politique de confidentialité</h1>
 
     <section>
-      <h2>Éditeur du site</h2>
-      <p>{{ editor.name }}<br>{{ editor.address }}<br>Contact : <a :href="`mailto:${editor.email}`">{{ editor.email }}</a></p>
-      <p>Directeur de la publication : {{ editor.director }}</p>
+      <h2>1. Éditeur du site</h2>
+      <p>Le présent site est édité par&nbsp;:</p>
+      <p>{{ editor.name }}<br>{{ editor.address }}<br>Adresse électronique&nbsp;: <a :href="`mailto:${editor.email}`">{{ editor.email }}</a></p>
+      <p>Directeur de la publication&nbsp;: {{ editor.director }}</p>
     </section>
 
     <section>
-      <h2>Hébergement</h2>
+      <h2>2. Hébergement</h2>
+      <p>Le site est hébergé par&nbsp;:</p>
       <p>{{ host.name }}<br>{{ host.address }}</p>
     </section>
 
     <section>
-      <h2>Collecte de ton adresse email</h2>
-      <p>Quand tu rejoins la waitlist, l'équipe du projet Signy, responsable du traitement, collecte uniquement ton adresse email.</p>
+      <h2>3. Protection des données personnelles</h2>
+      <p>
+        L'équipe du projet Signy, responsable du traitement, traite les données personnelles collectées sur ce site conformément
+        au Règlement (UE) 2016/679 (RGPD) et à la loi n°&nbsp;78-17 du 6&nbsp;janvier&nbsp;1978 modifiée, dite «&nbsp;Informatique et Libertés&nbsp;».
+      </p>
       <ul>
-        <li><strong>Pourquoi :</strong> t'annoncer le lancement de Signy, t'envoyer ton accès en avant-première et te donner des actualités du projet.</li>
-        <li><strong>Sur quelle base :</strong> ton consentement, donné en t'inscrivant.</li>
-        <li><strong>Où elle est stockée :</strong> chez Brevo (Sendinblue SAS), notre prestataire de gestion de la liste d'attente, sur des serveurs situés dans l'Union européenne.</li>
-        <li><strong>Qui y a accès :</strong> uniquement l'équipe Signy, et Brevo en tant que prestataire technique. Ton adresse n'est jamais vendue ni partagée.</li>
-        <li><strong>Combien de temps :</strong> jusqu'à ta désinscription, et au plus tard 12 mois après le lancement de Signy.</li>
+        <li><strong>Donnée collectée&nbsp;:</strong> l'adresse électronique renseignée dans le formulaire d'inscription à la liste d'attente.</li>
+        <li><strong>Finalités&nbsp;:</strong> informer les personnes inscrites du lancement de Signy, leur transmettre un accès en avant-première et leur adresser les actualités du projet.</li>
+        <li><strong>Base légale&nbsp;:</strong> le consentement de la personne concernée, recueilli lors de l'inscription (article 6.1.a du RGPD).</li>
+        <li><strong>Destinataires&nbsp;:</strong> les membres de l'équipe Signy et la société Brevo (Sendinblue SAS), sous-traitant chargé de la gestion de la liste d'attente. Les adresses ne sont ni vendues, ni louées, ni cédées à des tiers.</li>
+        <li><strong>Lieu de stockage&nbsp;:</strong> les serveurs de Brevo, situés dans l'Union européenne.</li>
+        <li><strong>Durée de conservation&nbsp;:</strong> jusqu'à la désinscription de la personne concernée et, au plus tard, douze mois après le lancement de Signy.</li>
       </ul>
     </section>
 
     <section>
-      <h2>Si tu as moins de 15 ans</h2>
+      <h2>4. Inscription des mineurs</h2>
       <p>
-        L'inscription à la waitlist est réservée aux personnes de 15 ans et plus.
-        Si un enfant de moins de 15 ans s'est inscrit, lui ou ses parents peuvent nous écrire à
-        <a :href="`mailto:${editor.email}`">{{ editor.email }}</a> : nous supprimerons son adresse.
+        L'inscription à la liste d'attente est réservée aux personnes âgées de 15&nbsp;ans et plus.
+        Si un mineur de moins de 15&nbsp;ans s'est inscrit, lui-même ou ses représentants légaux peuvent demander la suppression
+        de son adresse en écrivant à <a :href="`mailto:${editor.email}`">{{ editor.email }}</a>.
       </p>
     </section>
 
     <section>
-      <h2>Tes droits</h2>
+      <h2>5. Exercice de vos droits</h2>
       <p>
-        Tu peux retirer ton consentement et te désinscrire à tout moment, grâce au lien présent dans chacun de nos emails.
-        Tu peux aussi demander à accéder à tes données, les récupérer, les corriger, en limiter l'utilisation ou les supprimer en écrivant à
-        <a :href="`mailto:${editor.email}`">{{ editor.email }}</a>. Nous te répondrons dans un délai d'un mois.
-        Si tu estimes que tes droits ne sont pas respectés, tu peux adresser une réclamation à la
-        <a href="https://www.cnil.fr" target="_blank" rel="noopener">CNIL</a>.
+        Vous disposez d'un droit d'accès, de rectification, d'effacement, de limitation et de portabilité de vos données.
+        Vous pouvez également retirer votre consentement à tout moment, au moyen du lien de désinscription figurant dans chaque message.
+        Ce retrait ne remet pas en cause la licéité des traitements effectués auparavant.
+      </p>
+      <p>
+        Ces droits s'exercent par courrier électronique à l'adresse <a :href="`mailto:${editor.email}`">{{ editor.email }}</a>.
+        Une réponse vous sera apportée dans un délai d'un mois à compter de la réception de votre demande.
+      </p>
+      <p>
+        Si vous estimez que vos droits ne sont pas respectés, vous pouvez introduire une réclamation auprès de la Commission nationale
+        de l'informatique et des libertés (<a href="https://www.cnil.fr" target="_blank" rel="noopener">CNIL</a>).
       </p>
     </section>
 
     <section>
-      <h2>Cookies</h2>
-      <p>Ce site ne dépose aucun cookie de suivi ni de publicité.</p>
+      <h2>6. Cookies</h2>
+      <p>Le site ne dépose aucun cookie publicitaire, de suivi ou de mesure d'audience.</p>
     </section>
 
     <section>
-      <h2>Propriété intellectuelle</h2>
-      <p>Les textes, illustrations, logos et la marque Signy sont la propriété de leur éditeur. Toute reproduction sans autorisation est interdite.</p>
+      <h2>7. Propriété intellectuelle</h2>
+      <p>
+        L'ensemble des éléments composant le site, notamment les textes, les illustrations, les logos et le nom Signy, est protégé
+        au titre de la propriété intellectuelle. Toute reproduction ou représentation, totale ou partielle, sans autorisation
+        préalable de l'éditeur est interdite, sous réserve des exceptions prévues par la loi.
+      </p>
     </section>
 
     <p><a href="/">← Retour à l'accueil</a></p>
