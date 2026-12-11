@@ -48,6 +48,7 @@ Lancer en local : `npm install` puis `npm run dev`. Build : `npm run build` → 
 
 - Fautes corrigées : « Un suivi », « Choisis ta leçon », « Apprends avec des vidéos », « des signes qui s'adaptent ».
 - Cartes desktop : la maquette répète « Des leçons interactives » sur trois cartes. Le site utilise les titres de la version mobile.
+- Bandeau violet du bas : les deux coins du haut sont arrondis sur ordinateur (la maquette n'arrondit que le gauche).
 - Dégradé de la section « 3 étapes » refait en CSS, sans le grain de l'image d'origine (2,4 Mo).
 - Texte du bloc final : « Reçois ton accès en avant-première pour être le premier à tester Signy. » (remplace le Lorem ipsum).
 - Ajouts hors maquette : mention RGPD sous chaque formulaire, bandeau légal en bas de page, page mentions légales.

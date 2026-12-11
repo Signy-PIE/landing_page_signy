@@ -130,7 +130,7 @@ a { color: inherit; }
 
 /* Footer CTA */
 .cta {
-  background: var(--ink); color: #fff; border-radius: 60px 0 0 0; margin-top: -60px; position: relative;
+  background: var(--ink); color: #fff; border-radius: 60px 60px 0 0; margin-top: -60px; position: relative;
   display: flex; align-items: center; justify-content: center; gap: 24px;
   padding: 50px 20px 50px 220px; /* mockup offsets this block right of center */
 }
