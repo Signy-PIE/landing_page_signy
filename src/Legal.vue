@@ -31,6 +31,7 @@ const host = {
       <h2>2. Hébergement</h2>
       <p>Le site est hébergé par&nbsp;:</p>
       <p>{{ host.name }}<br>{{ host.address }}</p>
+      <p>Les serveurs sont situés en France, dans le centre de données d'OVHcloud à Gravelines (Nord).</p>
     </section>
 
     <section>
