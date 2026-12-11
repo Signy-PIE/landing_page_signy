@@ -81,8 +81,26 @@ const host = {
       <p>Le site ne dépose aucun cookie publicitaire, de suivi ou de mesure d'audience.</p>
     </section>
 
+    <section id="politique-video">
+      <h2>7. Politique vidéo et utilisation de la caméra</h2>
+      <p>
+        L'utilisation de l'application Signy nécessitera l'accès à la caméra de l'appareil de l'utilisateur, afin de lui permettre
+        de pratiquer les signes. Cet accès sera soumis à son autorisation préalable, qu'il pourra retirer à tout moment dans les
+        réglages de son appareil. Sans cette autorisation, les fonctionnalités reposant sur la caméra ne seront pas disponibles.
+      </p>
+      <p>
+        Le présent site n'accède pas à la caméra et ne collecte aucune image ni vidéo des visiteurs.
+        L'inscription à la liste d'attente ne vaut pas autorisation d'accès à la caméra.
+      </p>
+      <p>
+        Les conditions de traitement des images, notamment leur éventuel enregistrement, leur durée de conservation et leurs
+        destinataires, seront précisées dans la politique de confidentialité de l'application, portée à la connaissance des
+        utilisateurs avant toute activation de la caméra.
+      </p>
+    </section>
+
     <section>
-      <h2>7. Propriété intellectuelle</h2>
+      <h2>8. Propriété intellectuelle</h2>
       <p>
         L'ensemble des éléments composant le site, notamment les textes, les illustrations, les logos et le nom Signy, est protégé
         au titre de la propriété intellectuelle. Toute reproduction ou représentation, totale ou partielle, sans autorisation

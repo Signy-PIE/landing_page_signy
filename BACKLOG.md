@@ -19,6 +19,7 @@ Lancer en local : `npm install` puis `npm run dev`. Build : `npm run build` → 
 ## 2. À fournir / décider par le porteur du projet (pas des tâches dev)
 
 - [ ] Supprimer la liste Brevo au plus tard 12 mois après le lancement (durée annoncée dans `src/Legal.vue`).
+- [ ] Traitement des vidéos dans l'app (sur l'appareil ou serveur, enregistrement, durée, destinataires, mineurs) : à décider, puis à détailler dans la politique de confidentialité de l'app avant son lancement. La page légale l'annonce (section 7 de `src/Legal.vue`).
 - [ ] URLs des réseaux sociaux. Les ajouter dans `socials` en haut de `src/App.vue` : une icône s'affiche dès que son `href` est rempli.
 - [ ] Double opt-in Brevo (optionnel) : actuellement en inscription simple. S'il est activé, changer le message de succès dans `src/components/WaitlistForm.vue`.
 - [ ] Supprimer de la liste Brevo le contact de test `pas-un-email`, s'il existe.
