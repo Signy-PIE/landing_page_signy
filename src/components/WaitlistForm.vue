@@ -1,7 +1,8 @@
 <script setup>
 import { ref } from 'vue'
+import posthog from 'posthog-js'
 
-defineProps({ variant: { type: String, default: 'dark' } })
+const props = defineProps({ variant: { type: String, default: 'dark' } })
 
 // Public Brevo subscription form endpoint (no secret: safe to ship in the bundle).
 const BREVO_FORM_URL = 'https://b27d25a5.sibforms.com/serve/MUIFAGALrSMm09eNZF6uMzUYs1mFt5U6YwEgcm07BHbDfYw5Hd9rRwEkzE-ms15h3ovl0vX8hsEbGKrL1X8G1g6osem02ztieGkNKyRgACVtjB90AyQ435zn9ddXCT7Q-M8awFZ_zqHerEdAKT4HP2SYZeTzDmW_jpQV3rOJUW342vzjqVG8SXkWoNuRkcN_1GmWVy_2fTk61mF6'
@@ -19,8 +20,17 @@ async function submit() {
     const res = await fetch(`${BREVO_FORM_URL}?isAjax=1`, { method: 'POST', body })
     const data = await res.json()
     status.value = res.ok && data.success ? 'done' : 'error'
+    if (status.value === 'done') {
+      posthog.capture('waitlist_joined', { form_variant: props.variant })
+      posthog.logger?.info('waitlist signup accepted', { form_variant: props.variant })
+    } else {
+      posthog.logger?.warn('waitlist signup rejected by Brevo', { form_variant: props.variant, http_status: res.status })
+      posthog.capture('waitlist_signup_failed', { form_variant: props.variant, reason: 'rejected' })
+    }
   } catch {
     status.value = 'error'
+    posthog.logger?.error('waitlist signup request failed', { form_variant: props.variant, reason: 'network_error' })
+    posthog.capture('waitlist_signup_failed', { form_variant: props.variant, reason: 'network_error' })
   }
 }
 </script>
