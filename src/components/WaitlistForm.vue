@@ -5,7 +5,7 @@ import posthog from 'posthog-js'
 const props = defineProps({ variant: { type: String, default: 'dark' } })
 
 // Public Brevo subscription form endpoint (no secret: safe to ship in the bundle).
-const BREVO_FORM_URL = 'https://b27d25a5.sibforms.com/serve/MUIFAGALrSMm09eNZF6uMzUYs1mFt5U6YwEgcm07BHbDfYw5Hd9rRwEkzE-ms15h3ovl0vX8hsEbGKrL1X8G1g6osem02ztieGkNKyRgACVtjB90AyQ435zn9ddXCT7Q-M8awFZ_zqHerEdAKT4HP2SYZeTzDmW_jpQV3rOJUW342vzjqVG8SXkWoNuRkcN_1GmWVy_2fTk61mF6'
+const BREVO_FORM_URL = 'https://f9495f44.sibforms.com/serve/MUIFAPKuhcL0Q8BAy9tYnBNns7Eezs_IIZM9ITDroZm3LqUsbVJ9APn1W-RYLiPTopjHkzzFdXilgRGY-cDlhyMVq3tpn_AUMH5LInEkDY-cvtNlELGbiC56zEIayMtNgRpUJ2RCBA4qi2MwMU1jg50T854rEn6Bj9CqrRnaqIEUObR3944WxDD1H0wJOmac8xy4TKHFy4M5FeQirA=='
 
 const email = ref('')
 const status = ref('idle') // idle | sending | done | error
